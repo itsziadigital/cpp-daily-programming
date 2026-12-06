@@ -54,17 +54,6 @@ cpp-daily-programming/
 - Coding Challenges
 - Debugging and Optimization
 
-## 🚀 December 2026 Challenge
-
-My goal for December 2026 is to write **500 meaningful coding attempts** while maintaining daily consistency.
-
-| Challenge | Target |
-|---|---|
-| Start Date | December 1, 2026 |
-| End Date | December 31, 2026 |
-| Coding Attempts | 500 |
-| Programming Language | C++ |
-| Daily Practice | Yes |
 
 ## 📈 My Progress
 
