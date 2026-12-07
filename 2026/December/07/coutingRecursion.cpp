@@ -2,12 +2,13 @@
 using namespace std;
 void print(int n){
     if(n==0) return; 
+     // head recursion........
 
-    // head recursion........
-    print(n-1);
-
+     print(n-1);
 
     cout<<n<<endl;
+
+   
 
     //tail recurstion if recursive relation is below the processing. 
 }
