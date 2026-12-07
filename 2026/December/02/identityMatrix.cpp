@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 int main(){
-    int arr[3][3] = {1, 0, 0, 0, 1 , 0, 0, 0, 1};
+    int arr[3][3] = {1, 0, 0, 0, 1 , 0, 1, 0, 1};
 
     bool isIdentity = true;
     for(int i = 0; i<3; i++){
@@ -16,7 +16,6 @@ int main(){
                 isIdentity = false;
                 break;
             }
-            if(!isIdentity){ break; }
         }
         if(!isIdentity){ break; }
     }
