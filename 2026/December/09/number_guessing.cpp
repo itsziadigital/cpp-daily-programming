@@ -16,7 +16,7 @@ int main(){
         int secret;
         int maxNumber;
 
-        cout << "\n===== NUMBER GUESSING GAME =====\n";
+        cout << "\n NUMBER GUESSING GAME \n";
 
         cout << "Select your dificulty Level:\n";
         cout << "Press 1 for Easy.\n";
