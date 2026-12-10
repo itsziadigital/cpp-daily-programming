@@ -1,6 +1,17 @@
 #include<iostream>
 using namespace std;
+void print(int arr[], int s, int e){
+for(int i = s; i<=e; i++){
+    cout<<arr[i]<<" ";
+}
+cout<<endl;
+}
+
 bool binarySearch(int arr[], int s, int e, int key){
+
+    //print
+
+    print(arr, s, e);
     //base case
     if(s>e) return false; 
 
@@ -10,7 +21,7 @@ bool binarySearch(int arr[], int s, int e, int key){
     if(arr[mid]<key) {
         return binarySearch(arr, mid + 1, e, key);
     }
-    if(arr[mid]>key){
+    else{
         return binarySearch(arr, s, mid - 1, key);
     }
 }
