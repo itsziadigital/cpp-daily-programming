@@ -10,8 +10,8 @@ void update(int &n){
 }
 int main(){
     int i = 6;
-    cout<<"before update: "<<i;
+    cout<<"before update: "<<i<<endl;
     update(i);
-    cout<<"after update: "<<i;
+    cout<<"after update: "<<i<<endl;
 
 }
