@@ -27,4 +27,4 @@ int main(){
 
     vector<int> ans = reverse(a);
     printVector(ans);
-}
+} int a[5] = {1, 2, 3, 4, 5};
