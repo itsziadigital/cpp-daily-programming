@@ -5,9 +5,7 @@ int main(){
 
     ofstream outFile("file.txt");
 
-
     if(!outFile) cout<<"File cannot be created";
-    
     outFile<<"Hello World";
     outFile.close();
 
